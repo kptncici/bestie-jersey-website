@@ -12,15 +12,15 @@ Modern fashion streetwear landing page built with HTML, CSS, JavaScript, Tailwin
 
 ### Homepage
 
-![Homepage](homepage.png)
+![Homepage](assets/homepage.png)
 
 ### Product Carousel
 
-![Product Carousel](carousel-produk.png)
+![Product Carousel](assets/carousel-produk.png)
 
 ### Features Section
 
-![Features Section](features-section.png)
+![Features Section](assets/features-section.png)
 
 ---
 
