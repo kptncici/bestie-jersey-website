@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bestie Jersey - Streetwear Aesthetic</title>
+    <meta name="description"
+content="Bestie Jersey Premium Oversized Streetwear Indonesia">
+
+<meta name="keywords"
+content="jersey, oversized, streetwear, fashion">
+
+<meta name="author"
+content="Bestie Jersey">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: {
+                            50: '#fdf2f4',
+                            100: '#fce7eb',
+                            200: '#f9d0d9',
+                            300: '#f4a9ba',
+                            400: '#ec7894',
+                            500: '#df4d6f',
+                            600: '#c93052',
+                            700: '#a82340',
+                            800: '#8c2039',
+                            900: '#781f36',
+                            950: '#420c19',
+                        },
+                        cream: '#F5F0EB',
+                        navy: '#1a1a2e',
+                        gold: '#C9A96E',
+                    },
+                    fontFamily: {
+                        'outfit': ['Outfit', 'sans-serif'],
+                        'playfair': ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-cream font-outfit">
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <div class="w-10 h-10 bg-maroon-800 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                        <span class="text-white font-bold text-lg">B</span>
+                    </div>
+                    <span class="text-2xl font-bold text-maroon-950 tracking-tight">bestie</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#hero" class="nav-link">Beranda</a>
+                    <a href="#flavors" class="nav-link">Koleksi</a>
+                    <a href="#features" class="nav-link">Fitur</a>
+                    <a href="#about" class="nav-link">Tentang</a>
+                </div>
+
+                <!-- CTA & Mobile Toggle -->
+                <div class="flex items-center gap-4">
+                    <a href="#shop" class="hidden sm:inline-flex btn-shine bg-maroon-800 text-white px-6 py-2.5 rounded-full font-semibold text-sm hover:bg-maroon-900 transition-colors">
+                        Beli Sekarang
+                    </a>
+                    <button id="menu-toggle" class="md:hidden p-2 text-maroon-900">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-maroon-950 z-50 p-8">
+            <button id="menu-close" class="absolute top-6 right-6 text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="flex flex-col gap-6 mt-16">
+                <a href="#hero" class="mobile-link">Beranda</a>
+                <a href="#flavors" class="mobile-link">Koleksi</a>
+                <a href="#features" class="mobile-link">Fitur</a>
+                <a href="#about" class="mobile-link">Tentang</a>
+                <a href="#shop" class="mobile-cta">Beli Sekarang</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+        <!-- Floating Bubbles -->
+        <div id="bubbles" class="absolute inset-0 pointer-events-none"></div>
+
+        <!-- Background decorative text -->
+        <div class="hero-bg-text">
+            <h1>BESTIE STYLE</h1>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-grid">
+                <!-- Left Content -->
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="w-2 h-2 bg-maroon-600 rounded-full animate-pulse"></span>
+                        <span>Streetwear Aesthetic</span>
+                    </div>
+
+                    <h1 id="hero-title" class="hero-title">
+                        <span class="block">LIVE</span>
+                        <span class="block text-maroon-700">BOLD</span>
+                    </h1>
+
+                    <p class="hero-subtitle">Jersey Perfected</p>
+                    <p class="hero-desc">
+                        Oversized fit, premium fabric, 5 iconic designs. Same vibe, different energy.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#shop" class="btn-primary">SHOP NOW</a>
+                        <a href="#flavors" class="btn-secondary">Lihat Koleksi</a>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Terjual</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">4.9</div>
+                            <div class="stat-label">Rating</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Varian</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right - Product Images -->
+                <div class="hero-products">
+                    <div class="product-3d-container">
+                        <div class="product-3d product-main">
+                           <img src="images/chicago-jersey.png"
+                                 class="product-img"
+                                loading="lazy"
+                                alt="Chicago Jersey"
+                                style="transform: rotate(-8deg);">
+                        </div>
+                        <div class="product-3d product-side hidden sm:block">
+                            <img src="images/navy-chicago.png"
+                                 class="product-img"
+                                 loading="lazy"
+                                 alt="Navy Chicago Jersey"
+                                 style="transform: rotate(12deg);">
+                        </div>
+                        <div class="product-shadow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <svg class="w-6 h-6 text-maroon-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== TRY ALL COLORS SECTION ==================== -->
+    <section id="flavors" class="flavors-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flavors-grid">
+                <!-- Left - Text -->
+                <div class="reveal">
+                    <h2 class="flavors-title">
+                        TRY ALL<br>
+                        <span class="text-maroon-700">FIVE</span><br>
+                        COLORS
+                    </h2>
+                    <p class="flavors-desc">
+                        Setiap jersey kami dibuat dengan bahan premium dan sentuhan desain yang ikonik. 
+                        Kami tidak pernah menggunakan bahan murahan. Coba kelima varian dan temukan favoritmu!
+                    </p>
+                    <div class="color-dots">
+
+    <div class="color-dot active-dot"
+         data-slide="0"
+         style="background:#1a1a2e;"
+         title="Navy">
+    </div>
+
+    <div class="color-dot"
+         data-slide="1"
+         style="background:#6B1C23;"
+         title="Maroon">
+    </div>
+
+    <div class="color-dot"
+         data-slide="2"
+         style="background:#2d5016;"
+         title="Olive">
+    </div>
+
+    <div class="color-dot"
+         data-slide="3"
+         style="background:#C9A96E;"
+         title="Gold">
+    </div>
+
+    <div class="color-dot"
+         data-slide="4"
+         style="background:#E8DCC8;"
+         title="Cream">
+    </div>
+
+</div>
+                </div>
+
+                <!-- Right - Products cluster -->
+                <div class="relative h-[400px] sm:h-[500px] reveal">
+                    <div class="product-cluster product-cluster-1">
+                        <img src="images/maroon-la.png"
+                             loading="lazy"
+                             alt="Maroon LA Jersey"
+                             class="product-img"
+                             style="transform: rotate(-5deg);">
+                    </div>
+                    <div class="product-cluster product-cluster-2">
+                        <img src="images/olive-street.png"
+                             loading="lazy"
+                             alt="Olive Street Jersey"
+                             class="product-img"
+                             style="transform: rotate(8deg);">
+                    </div>
+                    <div class="product-cluster product-cluster-3">
+                        <img src="images/cream-classic.png"
+                             loading="lazy"
+                             alt="Cream Classic Jersey"
+                             class="product-img"
+                             style="transform: rotate(-12deg);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DIVE INTO BETTER STYLE SECTION ==================== -->
+    <section id="about" class="about-section">
+        <!-- Background text -->
+        <div class="about-bg-text">
+            <div class="stagger-text">DIVE</div>
+            <div class="stagger-text">INTO</div>
+            <div class="stagger-text">BETTER</div>
+            <div class="stagger-text">STYLE</div>
+        </div>
+
+        <div class="about-container">
+            <div class="about-content">
+                <!-- Floating product -->
+                <div class="about-product reveal">
+    <img
+        src="images/maroon-la.png"
+        loading="lazy"
+        alt="Featured Jersey"
+        class="about-product-img"
+        id="floating-jersey">
+
+    <div class="about-product-shadow"></div>
+</div>
+
+                <!-- Text content -->
+                <div class="text-center max-w-2xl reveal">
+                    <h2 class="about-title">Dive Into Better Style</h2>
+                    <p class="about-desc">
+                        Setiap jersey dirancang untuk memberikan kenyamanan maksimal tanpa mengorbankan gaya. 
+                        Dengan bahan breathable dan fit oversized yang sempurna, kamu akan merasa percaya diri 
+                        di setiap kesempatan.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CHOOSE YOUR STYLE SECTION ==================== -->
+    <section id="shop" class="shop-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="shop-title reveal">Choose Your Style</h2>
+
+            <!-- Carousel Container -->
+            <div class="carousel-wrapper">
+                <!-- Navigation Buttons -->
+                <button id="prev-btn" class="carousel-nav carousel-prev">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+                <button id="next-btn" class="carousel-nav carousel-next">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </button>
+
+                <!-- Carousel -->
+                <div id="carousel" class="carousel">
+                    <div id="carousel-track" class="carousel-track">
+
+                        <!-- Slide 1: Navy Chicago -->
+                        <div class="carousel-slide">
+                            <div class="carousel-card" style="background: #9B8AA5;">
+                                <div class="carousel-blob"></div>
+                                <div class="carousel-content">
+                                    <img src="images/navy-chicago.png"
+                                    class="carousel-img"
+                                    loading="lazy"
+                                    alt="Navy Chicago Jersey">
+                                    <h3>Navy Chicago</h3>
+                                    <p>Oversized Jersey • Rp 499.000</p>
+                                    <a href="https://wa.me/6281344261414?text=Halo%20saya%20ingin%20memesan%20Navy%20Chicago"
+                                    class="carousel-btn"
+                                    style="color:#9B8AA5;">
+                                    Pesan Sekarang
+</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: Maroon LA -->
+                        <div class="carousel-slide">
+                            <div class="carousel-card" style="background: #8B4A5E;">
+                                <div class="carousel-blob"></div>
+                                <div class="carousel-content">
+                                    <img src="images/maroon-la.png"
+                                    class="carousel-img"
+                                    loading="lazy"
+                                    alt="Maroon LA Jersey">
+                                    <h3>Maroon LA</h3>
+                                    <p>Oversized Jersey • Rp 799.000</p>
+                                    <a href="https://wa.me/6281344261414?text=Halo%20saya%20ingin%20memesan%20Maroon%20LA"
+                                    class="carousel-btn"
+                                    style="color:#8B4A5E;">
+                                    Pesan Sekarang
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: Olive Street -->
+                        <div class="carousel-slide">
+                            <div class="carousel-card" style="background: #7A8B69;">
+                                <div class="carousel-blob"></div>
+                                <div class="carousel-content">
+                                    <img src="images/olive-street.png"
+                                     class="carousel-img"
+                                     loading="lazy"
+                                    alt="Olive Street Jersey">
+                                    <h3>Olive Street</h3>
+                                    <p>Oversized Jersey • Rp 300.000</p>
+                                    <a href="https://wa.me/6281344261414?text=Halo%20saya%20ingin%20memesan%20Olive%20Street"
+                                    class="carousel-btn"
+                                    style="color:#7A8B69;">
+                                    Pesan Sekarang
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4: Gold Vintage -->
+                        <div class="carousel-slide">
+                            <div class="carousel-card" style="background: #B8956A;">
+                                <div class="carousel-blob"></div>
+                                <div class="carousel-content">
+                                    <img src="images/gold-vintage.png"
+                                     class="carousel-img"
+                                     loading="lazy"
+                                    alt="Gold Vintage Jersey">
+                                    <h3>Gold Vintage</h3>
+                                    <p>Oversized Jersey • Rp 559.000</p>
+                                    <a href="https://wa.me/6281344261414?text=Halo%20saya%20ingin%20memesan%20Gold%20Vintage"
+                                    class="carousel-btn"
+                                    style="color:#B8956A;">
+                                    Pesan Sekarang
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 5: Cream Classic -->
+                        <div class="carousel-slide">
+                            <div class="carousel-card" style="background: #C4B9A8;">
+                                <div class="carousel-blob"></div>
+                                <div class="carousel-content">
+                                    <img src="images/cream-classic.png"
+                                     class="carousel-img"
+                                     loading="lazy"
+                                    alt="Cream Classic Jersey">
+                                    <h3>Cream Classic</h3>
+                                    <p>Oversized Jersey • Rp 450.000</p>
+                                    <a href="https://wa.me/6281344261414?text=Halo%20saya%20ingin%20memesan%20Cream%20Classic"
+                                    class="carousel-btn"
+                                    style="color:#C4B9A8;">
+                                    Pesan Sekarang
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Dots indicator -->
+                <div class="carousel-dots">
+                    <button class="carousel-dot active" data-index="0"></button>
+                    <button class="carousel-dot" data-index="1"></button>
+                    <button class="carousel-dot" data-index="2"></button>
+                    <button class="carousel-dot" data-index="3"></button>
+                    <button class="carousel-dot" data-index="4"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="size-chart" class="py-24 bg-cream">
+
+    <div class="max-w-5xl mx-auto px-4">
+
+        <h2 class="text-center text-5xl font-black text-maroon-950 mb-10">
+            Size Chart
+        </h2>
+
+        <div class="overflow-x-auto">
+
+            <table class="w-full bg-white rounded-3xl overflow-hidden shadow-xl">
+
+                <thead>
+                    <tr class="bg-maroon-800 text-white">
+                        <th class="p-4">Size</th>
+                        <th class="p-4">Lebar</th>
+                        <th class="p-4">Panjang</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="p-4 text-center">S</td>
+                        <td class="p-4 text-center">50</td>
+                        <td class="p-4 text-center">70</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 text-center">M</td>
+                        <td class="p-4 text-center">53</td>
+                        <td class="p-4 text-center">72</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 text-center">L</td>
+                        <td class="p-4 text-center">56</td>
+                        <td class="p-4 text-center">74</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 text-center">XL</td>
+                        <td class="p-4 text-center">59</td>
+                        <td class="p-4 text-center">76</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- ==================== FEATURES SECTION ==================== -->
+    <section id="features" class="features-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Feature 1 -->
+            <div class="feature-row">
+                <div class="reveal feature-text order-2 lg:order-1">
+                    <h3>Streetwear<br>Goodness</h3>
+                    <p>
+                        Jersey kami dibuat dengan bahan premium yang breathable dan nyaman dipakai seharian. 
+                        Ucapkan selamat tinggal pada keringat berlebih dan sambut gaya yang fresh dengan setiap langkah.
+                    </p>
+                    <ul class="feature-list">
+                        <li>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Bahan Cotton Premium
+                        </li>
+                        <li>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Fit Oversized Sempurna
+                        </li>
+                        <li>
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            Jahitan Reinforced
+                        </li>
+                    </ul>
+                </div>
+                <div class="reveal feature-img-wrap order-1 lg:order-2">
+                    <div class="feature-img-container">
+                        <img src="images/chicago-jersey.png"
+                         loading="lazy"
+                         alt="Chicago Jersey">
+                        <div class="feature-shadow"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-row">
+                <div class="reveal feature-img-wrap">
+                    <div class="feature-img-container">
+                        <img src="images/la-jersey.png" 
+                             loading="lazy"
+                             alt="Lightweight Feature" class="feature-img">
+                        <div class="feature-shadow"></div>
+                    </div>
+                </div>
+                <div class="reveal feature-text">
+                    <h3>Light Fabric,<br>Big Statement</h3>
+                    <p>
+                        Nikmati kenyamanan maksimal tanpa beban. Dengan berat hanya 200gsm, 
+                        jersey ini ringan namun tetap memberikan kesan bold dan stylish.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-row">
+                <div class="reveal feature-text order-2 lg:order-1">
+                    <h3>Naturally<br>Refreshing</h3>
+                    <p>
+                        Dibuat dengan bahan alami terbaik, jersey kami bebas dari bahan kimia berbahaya. 
+                        Rasakan kenyamanan yang sejuk dan nyaman sepanjang hari.
+                    </p>
+                </div>
+                <div class="reveal feature-img-wrap order-1 lg:order-2">
+                    <div class="feature-img-container">
+                        <img src="images/maroon-la.png" 
+                             loading="lazy"
+                             alt="Maroon LA Jersey" 
+                             class="feature-img">
+                        <div class="feature-shadow"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="testimonials">
+
+<div class="container">
+
+<h2>Testimoni Pelanggan</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial-card">
+★★★★★
+<p>Bahannya premium banget.</p>
+<strong>Rizky</strong>
+</div>
+
+<div class="testimonial-card">
+★★★★★
+<p>Fit oversizednya pas.</p>
+<strong>Dimas</strong>
+</div>
+
+<div class="testimonial-card">
+★★★★★
+<p>Printing awet dan nyaman.</p>
+<strong>Fajar</strong>
+</div>
+
+</div>
+
+</div>
+</section>
+
+    <!-- ==================== MARQUEE SECTION ==================== -->
+    <section class="marquee-section">
+        <div class="marquee-container">
+            <div class="marquee-text">
+                <span>STYLE THAT MAKES YOU SMILE &nbsp;&nbsp;&nbsp;</span>
+                <span>STYLE THAT MAKES YOU SMILE &nbsp;&nbsp;&nbsp;</span>
+            </div>
+        </div>
+
+        <!-- Rotating Badge -->
+        <div class="marquee-badge">
+            <div class="rotating-badge">
+                <svg viewBox="0 0 100 100" class="badge-svg">
+                    <defs>
+                        <path id="circle" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/>
+                    </defs>
+                    <text font-size="11" font-weight="bold" fill="#8B4A5E">
+                        <textPath href="#circle">LOVE YOUR STYLE • LOVE YOUR VIBE • </textPath>
+                    </text>
+                </svg>
+                <div class="badge-icon">✦</div>
+            </div>
+        </div>
+
+        <!-- Logo -->
+        <div class="marquee-logo">
+            <span>bestie</span>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 bg-white">
+
+    <div class="max-w-4xl mx-auto px-4">
+
+        <h2>FAQ</h2>
+
+        <div class="faq-item">
+            <h3>Apakah bisa tukar size?</h3>
+            <p>Bisa dalam 7 hari setelah barang diterima.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Berapa lama pengiriman?</h3>
+            <p>2-5 hari kerja.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Bahan apa yang digunakan?</h3>
+            <p>Cotton Premium 200gsm.</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="footer-grid">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">B</div>
+                        <span>bestie</span>
+                    </div>
+                    <p>Streetwear aesthetic untuk bestiemu. Same vibe, different energy.</p>
+                </div>
+
+                <!-- Links -->
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#hero">Beranda</a></li>
+                        <li><a href="#flavors">Koleksi</a></li>
+                        <li><a href="#features">Fitur</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Bantuan</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Pengiriman</a></li>
+                        <li><a href="#">Pengembalian</a></li>
+                        <li><a href="#">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Dapatkan update koleksi terbaru.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Email kamu">
+                        <button>→</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                <p>© 2026 Nrhamadani. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+    <a href="https://wa.me/6281344261414"
+   class="whatsapp-float"
+   target="_blank">
+
+   💬
+
+</a>
+</body>
+</html>
